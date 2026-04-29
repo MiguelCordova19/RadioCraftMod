@@ -1,0 +1,7 @@
+{
+  "block.radiomod.radio_block": "Radio",
+  "item.radiomod.radio_block": "Radio",
+  "itemGroup.radiomod.radio_tab": "Radio Mod",
+  "advancement.radiomod.craft_radio.title": "¡Hora de DJ!",
+  "advancement.radiomod.craft_radio.description": "Craftea una Radio para reproducir música desde URLs"
+}

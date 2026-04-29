@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "radiomod",
+	"version": "1.0.0",
+	"name": "Radio Mod",
+	"description": "Mod reproduccion de musica",
+	"authors": [
+		"MACSDEV"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/modid/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+            "com.radiomod.RadioMod"
+		],
+		"client": [
+			"com.radiomod.client.RadioModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

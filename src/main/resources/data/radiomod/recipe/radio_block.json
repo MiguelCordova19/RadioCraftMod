@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "INI",
+    "RJR",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:note_block",
+    "R": "minecraft:redstone",
+    "J": "minecraft:jukebox"
+  },
+  "result": {
+    "id": "radiomod:radio_block",
+    "count": 1
+  }
+}

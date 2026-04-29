@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "radiomod:block/radio_block",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "radiomod:block/radio_block",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "radiomod:block/radio_block",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "radiomod:block/radio_block",
+      "y": 0
+    }
+  }
+}
